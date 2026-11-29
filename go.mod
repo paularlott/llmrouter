@@ -8,7 +8,7 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/google/uuid v1.6.0
 	github.com/paularlott/cli v0.10.3
-	github.com/paularlott/lmchatkit v0.14.0
+	github.com/paularlott/lmchatkit v0.14.1
 	github.com/paularlott/logger v0.4.0
 	github.com/paularlott/mcp v0.41.0
 	github.com/paularlott/scriptling v0.45.3
